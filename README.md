@@ -49,6 +49,7 @@ Azure, Kubernetes, CI/CD, infrastructure, identity and troubleshooting, extendin
 ### ⚙️ Platform Engineering
 - 🏗️ [Platform Engineering Field Notes](platform-engineering-field-notes.md) - Golden paths, platform APIs, guardrails and SLOs.
 - 📡 [OpenTelemetry Field Notes](opentelemetry-field-notes.md) - Traces, metrics, logs, propagation and Collector diagnostics.
+- 📈 [Cloud-Native Observability Stack](cloud-native-observability-field-notes.md) - Prometheus, Grafana, Loki, Alloy, Tempo, correlation and production guardrails.
 - ️💰 [FinOps Field Notes](finops-field-notes.md) - Cost allocation, guardrails, unit economics and workload efficiency.
 
 ### 🤖 AI Workloads
