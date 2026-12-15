@@ -56,6 +56,7 @@ Azure, Kubernetes, CI/CD, infrastructure, identity and troubleshooting, extendin
 - 🧠 [AI Workload Operations Field Notes](ai-workload-operations-field-notes.md) - Endpoint boundaries, latency, retries, token costs and evaluation.
 
 ### 🧭 Agentic Systems
+- 🧩 [Agentic Architecture Patterns](agentic-architecture-patterns-field-notes.md) - Workflow selection, agent loops, planning, evaluation and bounded execution.
 - 🤖 [Agentic Workload Model](agentic-workload-model-field-notes.md) - Runtime primitives, lifecycle, approvals and recovery boundaries.
 - 🧭 [Agent Orchestration Field Notes](agent-orchestration-field-notes.md) - Routing, queues, concurrency, retries and approval gates.
 - 🔐 [Agent Identity and Isolation Field Notes](agent-identity-isolation-field-notes.md) - Scoped credentials, tool authorization, sandbox and tenant boundaries.
