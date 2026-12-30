@@ -60,6 +60,7 @@ Azure, Kubernetes, CI/CD, infrastructure, identity and troubleshooting, extendin
 - 📚 [Context Engineering Field Notes](context-engineering-field-notes.md) - Context assembly, retrieval, provenance, compaction and token budgets.
 - 🧠 [Agent Memory Engineering Field Notes](agent-memory-engineering-field-notes.md) - Memory lifecycle, provenance, retention and scoped retrieval.
 - 🛠️ [Agent Tool Engineering Field Notes](agent-tool-engineering-field-notes.md) - Typed contracts, structured outcomes, side effects and safe retries.
+- 🔌 [Model Context Protocol (MCP)](mcp-field-notes.md) - Stateless 2026 protocol, discovery, transports, authorisation and operational boundaries.
 - 🤖 [Agentic Workload Model](agentic-workload-model-field-notes.md) - Runtime primitives, lifecycle, approvals and recovery boundaries.
 - 🧭 [Agent Orchestration Field Notes](agent-orchestration-field-notes.md) - Routing, queues, concurrency, retries and approval gates.
 - 🔐 [Agent Identity and Isolation Field Notes](agent-identity-isolation-field-notes.md) - Scoped credentials, tool authorization, sandbox and tenant boundaries.
